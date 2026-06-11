@@ -1,13 +1,9 @@
 import { useState } from 'react'
-import './App.css'
-import Wipro from './component/Wipro'
+import BMICalculator from './component/BMICalculator'
 function App() {
   return (
    <>
-   <Wipro/>
-   </>
+<BMICalculator/>  </>
   )
-   
 }
-
 export default App
